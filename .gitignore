@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# berkas bantu yang dibuat otomatis oleh next dev
+AGENTS.md
