@@ -3084,6 +3084,7 @@ html[data-film="off"] .top__book {
 
 .chat__head > div {
   display: grid;
+  min-width: 0;
   line-height: 1.25;
   margin-right: auto;
 }
@@ -3095,7 +3096,10 @@ html[data-film="off"] .top__book {
 }
 
 .chat__head small {
+  overflow: hidden;
   font-size: 0.74rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
   opacity: 0.68;
 }
 
