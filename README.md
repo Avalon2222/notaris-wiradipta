@@ -6,7 +6,7 @@
 
 > **Proyek konsep** rancangan [ADFA STONES](https://adfastones.com/?ref=notaris-wiradipta). Kantor Notaris & PPAT Anindita Wiradipta adalah kantor rekaan. Nama, alamat, nomor surat keputusan, nomor berkas, dan kode dokumen di dalamnya adalah data contoh untuk memperlihatkan cara kerja situsnya.
 
-Demo: [notaris-wiradipta.vercel.app](https://notaris-wiradipta.vercel.app)
+Demo: [wiradipta.adfastones.com](https://wiradipta.adfastones.com)
 
 ![Pembuka](docs/screenshots/01-hero.jpg)
 
