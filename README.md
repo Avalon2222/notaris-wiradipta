@@ -4,7 +4,7 @@
 
 **One deed, one scroll.** Website kantor Notaris & PPAT yang membuka diri dengan perjalanan satu akta jual beli: berkas diperiksa, akta diketik kata demi kata, ditandatangani empat pihak, dicap, diarsipkan, sampai sertipikat berganti nama. Semuanya terjadi di atas foto asli yang bergerak mengikuti scroll. Di bawahnya ada alat yang memang dipakai klien kantor notaris: daftar dokumen per layanan, simulasi pajak dan biaya resmi, lacak berkas, verifikasi covernote, janji temu, dan asisten tanya jawab.
 
-> **Proyek konsep** rancangan [ADFA STONES](https://adfa-stones.vercel.app/?ref=notaris-wiradipta). Kantor Notaris & PPAT Anindita Wiradipta adalah kantor rekaan. Nama, alamat, nomor surat keputusan, nomor berkas, dan kode dokumen di dalamnya adalah data contoh untuk memperlihatkan cara kerja situsnya.
+> **Proyek konsep** rancangan [ADFA STONES](https://adfastones.com/?ref=notaris-wiradipta). Kantor Notaris & PPAT Anindita Wiradipta adalah kantor rekaan. Nama, alamat, nomor surat keputusan, nomor berkas, dan kode dokumen di dalamnya adalah data contoh untuk memperlihatkan cara kerja situsnya.
 
 Demo: [notaris-wiradipta.vercel.app](https://notaris-wiradipta.vercel.app)
 

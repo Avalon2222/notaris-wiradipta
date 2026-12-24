@@ -104,5 +104,5 @@ test("identitas kantor ditandai sebagai contoh", () => {
   assert.equal(site.official, false);
   assert.equal(site.whatsapp, "");
   assert.ok(site.email.endsWith(".example"));
-  assert.ok(site.studio.url.startsWith("https://adfa-stones.vercel.app"));
+  assert.ok(site.studio.url.startsWith("https://adfastones.com"));
 });

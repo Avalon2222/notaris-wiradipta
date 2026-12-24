@@ -13,7 +13,7 @@ export const site = {
   since: 2014,
   /** false = situs masih berupa demo: muncul keterangan proyek konsep dan mesin pencari tidak mengindeks. */
   official: false,
-  studio: { name: "ADFA STONES", url: "https://adfa-stones.vercel.app/?ref=notaris-wiradipta" },
+  studio: { name: "ADFA STONES", url: "https://adfastones.com/?ref=notaris-wiradipta" },
   address: { street: "Jl. Senandika No. 27", area: "Kebayoran Baru", city: "Jakarta Selatan", postal: "12160" },
   /** Wilayah jabatan notaris meliputi satu provinsi; daerah kerja PPAT mengikuti surat keputusannya. */
   notaryArea: { id: "Provinsi Daerah Khusus Jakarta", en: "Special Region of Jakarta" } satisfies Text,
